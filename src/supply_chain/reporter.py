@@ -243,7 +243,7 @@ def _generate_severity_pie(counts: Dict[Severity, int]) -> str:
 
     svg_parts = ['<svg width="400" height="220" viewBox="0 0 400 220">']
     cx, cy, r = 120, 110, 80
-    start_angle = 0
+    start_angle = 0.0
 
     import math
     for severity, label in items:
