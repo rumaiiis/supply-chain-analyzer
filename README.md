@@ -8,6 +8,10 @@
 
 Scan Python and npm dependencies for supply chain security risks. Detects typosquatting, maintainer compromise signals, abandoned packages, known vulnerabilities, and license incompatibilities -- all from the command line with scored HTML reports.
 
+<p align="center">
+  <img src="assets/demo.svg" alt="Demo" width="800" />
+</p>
+
 ## Why this exists
 
 Supply chain attacks target the packages your code depends on. A single typosquatted package name, a hijacked maintainer account, or an abandoned library with unpatched CVEs can compromise your entire build pipeline. This tool checks your dependency files against multiple risk categories and produces a prioritized report so you can act on the highest risks first.
