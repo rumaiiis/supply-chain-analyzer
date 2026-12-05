@@ -38,6 +38,12 @@ dev = [
     "mypy>=1.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/rumaiiis/supply-chain-analyzer"
+Repository = "https://github.com/rumaiiis/supply-chain-analyzer"
+Documentation = "https://rumaiiis.github.io/supply-chain-analyzer"
+Issues = "https://github.com/rumaiiis/supply-chain-analyzer/issues"
+
 [project.scripts]
 supply-chain = "supply_chain.cli:main"
 
