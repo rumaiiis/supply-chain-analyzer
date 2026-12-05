@@ -144,9 +144,9 @@ make lint
 
 ## Related projects
 
+- [container-security-scanner](https://github.com/rumaiiis/container-security-scanner) -- Dockerfile and K8s security scanning
 - [detection-as-code](https://github.com/rumaiiis/detection-as-code) -- CI/CD pipeline for Sigma rule testing
-- [attack-simulation-framework](https://github.com/rumaiiis/attack-simulation-framework) -- Purple team adversary simulation
-- [threat-intel-platform](https://github.com/rumaiiis/threat-intel-platform) -- Threat intelligence aggregation
+- [yara-forge](https://github.com/rumaiiis/yara-forge) -- YARA rule development for malware detection
 
 ## Author
 
