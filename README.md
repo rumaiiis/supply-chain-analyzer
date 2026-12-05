@@ -3,6 +3,7 @@
 [![CI](https://github.com/rumaiiis/supply-chain-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/rumaiiis/supply-chain-analyzer/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+[![Docker](https://img.shields.io/badge/docker-ready-blue?style=flat-square)](https://hub.docker.com/r/rumaiiis/supply-chain-analyzer)
 
 Scan Python and npm dependencies for supply chain security risks. Detects typosquatting, maintainer compromise signals, abandoned packages, known vulnerabilities, and license incompatibilities -- all from the command line with scored HTML reports.
 
