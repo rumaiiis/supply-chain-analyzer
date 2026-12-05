@@ -11,8 +11,7 @@ from supply_chain import __version__
 from supply_chain.demo import generate_demo_scan
 from supply_chain.reporter import generate_html_report
 from supply_chain.scanner import scan_directory, scan_file, scan_single_package
-from supply_chain.scoring import Severity
-
+from supply_chain.scoring import ScanResult, Severity
 
 SEVERITY_COLORS_CLI = {
     Severity.CRITICAL: "red",
@@ -111,14 +110,23 @@ def check(package_name: str, version: str | None, ecosystem: str) -> None:
         click.echo()
 
 
-def _print_summary(result: "supply_chain.scoring.ScanResult") -> None:  # type: ignore[name-defined]
+def _print_summary(result: ScanResult) -> None:
     click.echo("Risk Summary:")
     click.echo(f"  Total packages:  {result.total_packages}")
-    click.secho(f"  Critical:        {result.critical_count}", fg="red" if result.critical_count else None)
-    click.secho(f"  High:            {result.high_count}", fg="yellow" if result.high_count else None)
+    click.secho(
+        f"  Critical:        {result.critical_count}",
+        fg="red" if result.critical_count else None,
+    )
+    click.secho(
+        f"  High:            {result.high_count}",
+        fg="yellow" if result.high_count else None,
+    )
     click.echo(f"  Medium:          {result.medium_count}")
     click.echo(f"  Low:             {result.low_count}")
-    click.secho(f"  Clean:           {result.clean_count}", fg="green" if result.clean_count else None)
+    click.secho(
+        f"  Clean:           {result.clean_count}",
+        fg="green" if result.clean_count else None,
+    )
     click.echo(f"  Total findings:  {result.total_findings}")
 
     if result.critical_count > 0 or result.high_count > 0:

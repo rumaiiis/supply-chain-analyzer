@@ -138,7 +138,8 @@ def analyze_license(
                 ),
                 recommendation=(
                     "Review the copyleft obligations. Consider whether your usage "
-                    "triggers the copyleft requirement, or find a permissively licensed alternative."
+                    "triggers the copyleft requirement, or find a permissively licensed "
+                    "alternative."
                 ),
                 evidence=f"Package license: {normalized}, Project license: {project_license}",
             ))

@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 
 from supply_chain.analyzers.abandonment import analyze_abandonment
 from supply_chain.analyzers.license import analyze_license

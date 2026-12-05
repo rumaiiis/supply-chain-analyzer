@@ -3,8 +3,7 @@
 import os
 import tempfile
 
-from supply_chain.scanner import scan_file, scan_directory, scan_single_package
-from supply_chain.scoring import Severity
+from supply_chain.scanner import scan_directory, scan_file, scan_single_package
 
 
 def test_scan_requirements_file():

@@ -1,7 +1,7 @@
 """Tests for metadata analysis."""
 
 from supply_chain.analyzers.metadata import analyze_metadata
-from supply_chain.scoring import DependencyScore, FindingCategory, Severity
+from supply_chain.scoring import DependencyScore, Severity
 
 
 def test_missing_description():
@@ -14,7 +14,11 @@ def test_missing_description():
 def test_no_repo_url():
     dep = DependencyScore(name="no-repo")
     analyze_metadata(dep, homepage=None, repository=None)
-    findings = [f for f in dep.findings if "repository" in f.title.lower() or "homepage" in f.title.lower()]
+    findings = [
+        f
+        for f in dep.findings
+        if "repository" in f.title.lower() or "homepage" in f.title.lower()
+    ]
     assert len(findings) >= 1
 
 

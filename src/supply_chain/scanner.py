@@ -11,8 +11,8 @@ from supply_chain.analyzers.metadata import analyze_metadata
 from supply_chain.analyzers.typosquat import analyze_typosquatting
 from supply_chain.analyzers.vulnerability import analyze_vulnerabilities
 from supply_chain.parsers.dockerfile import find_dockerfiles, parse_dockerfile
-from supply_chain.parsers.package_json import find_npm_files, detect_and_parse_npm
-from supply_chain.parsers.requirements import find_dependency_files, detect_and_parse
+from supply_chain.parsers.package_json import detect_and_parse_npm, find_npm_files
+from supply_chain.parsers.requirements import detect_and_parse, find_dependency_files
 from supply_chain.scoring import DependencyScore, ScanResult
 
 

@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from datetime import datetime
-from typing import Dict, List
+from typing import Dict
 
 from supply_chain.scoring import (
     DependencyScore,
@@ -11,7 +11,6 @@ from supply_chain.scoring import (
     ScanResult,
     Severity,
 )
-
 
 SEVERITY_COLORS = {
     Severity.CRITICAL: "#dc2626",

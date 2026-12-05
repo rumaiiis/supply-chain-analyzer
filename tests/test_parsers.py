@@ -4,16 +4,16 @@ import json
 import os
 import tempfile
 
-from supply_chain.parsers.requirements import (
-    parse_requirements_txt,
-    parse_pipfile,
-    parse_pyproject_toml,
-)
+from supply_chain.parsers.dockerfile import parse_dockerfile
 from supply_chain.parsers.package_json import (
     parse_package_json,
     parse_package_lock,
 )
-from supply_chain.parsers.dockerfile import parse_dockerfile
+from supply_chain.parsers.requirements import (
+    parse_pipfile,
+    parse_pyproject_toml,
+    parse_requirements_txt,
+)
 
 
 def test_parse_requirements_txt():
